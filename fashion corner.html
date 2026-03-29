@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fashion Corner</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Arial', sans-serif;
+        background-color: #0F0F0F;
+        color: #FFFFFF;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 50px;
+        border-bottom: 1px solid #333;
+    }
+
+    header h1 {
+        font-size: 24px;
+        letter-spacing: 2px;
+    }
+
+    nav a {
+        color: #FFFFFF;
+        text-decoration: none;
+        margin-left: 25px;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #D4AF37;
+    }
+
+    .hero {
+        height: 90vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background: url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd47') no-repeat center/cover;
+    }
+
+    .hero h2 {
+        font-size: 50px;
+        background: rgba(0,0,0,0.6);
+        padding: 20px;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 25px;
+        background-color: #D4AF37;
+        color: black;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .products {
+        padding: 50px;
+        text-align: center;
+    }
+
+    .products h2 {
+        margin-bottom: 40px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background-color: #1A1A1A;
+        padding: 20px;
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+    }
+
+    .card img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .card h3 {
+        margin: 15px 0 5px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        border-top: 1px solid #333;
+        margin-top: 40px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>FASHION CORNER</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Premium Style Collection</h2>
+        <a href="#" class="btn">Shop Now</a>
+    </div>
+</section>
+
+<section class="products">
+    <h2>Featured Products</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+            <h3>Black T-Shirt</h3>
+            <p>₹499</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246">
+            <h3>Denim Jacket</h3>
+            <p>₹1299</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1514996937319-344454492b37">
+            <h3>Casual Shirt</h3>
+            <p>₹799</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Fashion Corner | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
